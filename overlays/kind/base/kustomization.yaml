@@ -3,9 +3,9 @@ kind: Kustomization
 
 resources:
   - ../appprojects/argocd
-  - ../appprojects/observability
-  - ../appprojects/projectapplication
-  # - ../appprojects/kube-prometheus-stack
+  # - ../appprojects/observability
+  # - ../appprojects/projectapplication
+  - ../appprojects/kube-prometheus-stack
 
 helmGlobals:
   chartHome: ../../../charts
