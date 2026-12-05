@@ -10,7 +10,7 @@ spec:
   project: project
   source:
     path: overlays/docker-desktop
-    repoURL: https://github.com/Vail-X/project-postiz
+    repoURL: https://github.com/Vail-X/project-postiz.git
     targetRevision: main
   syncPolicy:
     automated:
