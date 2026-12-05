@@ -3,7 +3,7 @@ kind: Kustomization
 
 resources:
   - ../appprojects/argocd
-  # - ../appprojects/postiz
+  - ../appprojects/postiz
 
 helmGlobals:
   chartHome: ../../../charts
